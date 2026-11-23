@@ -1,0 +1,14 @@
+{
+  "run": "S01R01",
+  "view_start_s": 1129.765,
+  "view_stop_s": 1150.828,
+  "threshold": 0.4500000000000001,
+  "cues_during_freezing": 1,
+  "false_cues": 8,
+  "decision_available_s": 21.062999999999874,
+  "positive_decision_s": 16.34400000000005,
+  "annotated_freeze_s": 1.0629999999998745,
+  "votes": 2,
+  "cooldown_s": 2.0,
+  "design": "compact_timeline"
+}

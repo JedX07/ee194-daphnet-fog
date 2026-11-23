@@ -1,0 +1,71 @@
+{
+  "python": "3.14.2",
+  "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.4.1",
+    "pandas": "3.1.1",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "pypdf": "7.1.1",
+    "nbformat": "5.10.4"
+  },
+  "checks": [
+    {
+      "check": "verify_analysis.py",
+      "passed": true,
+      "seconds": 0.91,
+      "stdout": "Passed spectral, baseline-channel, endpoint, cue-state and absent-class checks.\n",
+      "stderr": ""
+    },
+    {
+      "check": "signal_checks.py",
+      "passed": true,
+      "seconds": 1.11,
+      "stdout": "Verified sampling clock, stateful streaming and independence from future samples.\n",
+      "stderr": ""
+    },
+    {
+      "check": "verify_quality_fix.py",
+      "passed": true,
+      "seconds": 1.59,
+      "stdout": "Passed QC bounds, clean filter/window inputs, all-event retention, common comparison grids, available-time rates, cue labels and source preservation.\n",
+      "stderr": ""
+    },
+    {
+      "check": "verify_engineering.py",
+      "passed": true,
+      "seconds": 1.14,
+      "stdout": "Passed controller equivalence, negative-only handling, training/test isolation, inner optimum, reference reproduction, all-event scoring, dropout coverage and causal cooldown checks.\n",
+      "stderr": ""
+    },
+    {
+      "check": "verify_spectral.py",
+      "passed": true,
+      "seconds": 1.02,
+      "stdout": "Passed: known-signal Welch units/band separation, rank-18 identity, 60 participant folds, identical grids, unchanged original spectral predictions, 237 events per variant and streaming timing checks.\n",
+      "stderr": ""
+    },
+    {
+      "check": "verify_replay.py",
+      "passed": true,
+      "seconds": 1.06,
+      "stdout": "Passed: left-edge held decisions, clipped availability, no bridging of quality gaps, half-open event/viewport boundaries and unchanged nine-cue reference example (one in-freeze, eight false).\n",
+      "stderr": ""
+    },
+    {
+      "check": "verify_project.py",
+      "passed": true,
+      "seconds": 1.16,
+      "stdout": "Passed spectral, baseline-channel, endpoint, cue-state and absent-class checks.\nPassed: six feature/decoder settings, 60 outer fits, identical sample grids, reused combined fits, separate costs, ROC curves, sensor subsets, and unchanged original files.\n",
+      "stderr": ""
+    },
+    {
+      "check": "Notebook schema, saved outputs and Python syntax",
+      "passed": true
+    }
+  ],
+  "document_checks": "Not applicable: standalone project-report documents are not part of this submission.",
+  "models_refitted": false,
+  "passed": true
+}

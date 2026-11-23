@@ -1,0 +1,8 @@
+{
+  "fog_analysis.py": "85374502efad6308cf6ed5c9b649fe10e28c992a27d4bc26c1ec6fd7c7ca4e44",
+  "fog_quality.py": "c75d53ae665558117594d409cb24c48c5de345c9ad144ea0187e96726a7aa9f4",
+  "feature_analysis.py": "fda5615a055f04747de7be10fd5fb36a038eb6705de0d984ccecfcf9152cae51",
+  "analysis/features_4s.parquet": "6ccfc9b30ce55f32185d26c7bc504fb3075d4d47dd54d0b42be278f07fa8c531",
+  "analysis/out_of_subject_predictions.parquet": "f7240d8aca54baa578a023c235f85f6d77a350aeb3573de0c713a587e43ba0c7",
+  "analysis/tables/annotated_events.csv": "929d082e3a235514a362b5f01b399957ab56205e93214dbc1bfa4a903baf294d"
+}

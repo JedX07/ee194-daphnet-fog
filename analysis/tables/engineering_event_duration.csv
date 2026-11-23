@@ -1,0 +1,9 @@
+model,duration_bin,events,detected,event_sensitivity
+LDA-cue-aware,<2 s,48,11,0.22916666666666666
+LDA-cue-aware,2–<5 s,66,30,0.45454545454545453
+LDA-cue-aware,5–<10 s,65,59,0.9076923076923077
+LDA-cue-aware,≥10 s,58,55,0.9482758620689655
+LDA-frequency,<2 s,48,17,0.3541666666666667
+LDA-frequency,2–<5 s,66,47,0.7121212121212122
+LDA-frequency,5–<10 s,65,65,1.0
+LDA-frequency,≥10 s,58,58,1.0

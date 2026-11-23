@@ -1,0 +1,10 @@
+sensor,axis,training_subjects,maximum_absolute_identity_error
+ankle,forward,S02–S10,9.084621195022929e-16
+ankle,vertical,S02–S10,1.5229110290546077e-15
+ankle,lateral,S02–S10,1.7610588919536034e-15
+thigh,forward,S02–S10,8.881784197001252e-16
+thigh,vertical,S02–S10,8.881784197001252e-16
+thigh,lateral,S02–S10,1.5126788710517758e-15
+trunk,forward,S02–S10,8.881784197001252e-16
+trunk,vertical,S02–S10,8.881784197001252e-16
+trunk,lateral,S02–S10,9.159339953157541e-16

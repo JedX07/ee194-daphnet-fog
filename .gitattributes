@@ -1,0 +1,17 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.csv text eol=lf
+*.txt -text
+README -text
+*.parquet binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pptx binary
+
+# Preserve original dataset/documentation hashes across platforms
+dataset/** -text
+doc/** -text
+scripts/** -text

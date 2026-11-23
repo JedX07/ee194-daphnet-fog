@@ -1,0 +1,4 @@
+feature_approach,features,feature_ms_per_window,repeats,windows_per_repeat,signal_buffer_bytes,feature_vector_bytes,feature_complexity
+time,18,0.012634083977900445,3,500,18432,144,O(CN)
+frequency,27,0.02867758402135223,3,500,18432,216,O(CN log N)
+combined,45,0.04085141600808129,3,500,18432,360,O(CN log N)

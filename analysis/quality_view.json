@@ -1,0 +1,59 @@
+{
+  "design": "recorded_vs_usable",
+  "examples": [
+    {
+      "run": "S06R01",
+      "center_s": 1170.296,
+      "channel_column": 5,
+      "visible_samples": 192,
+      "rejected_samples": 3,
+      "settling_samples": 64,
+      "usable_samples": 125,
+      "max_absolute_raw_g": 13.144,
+      "state_intervals": [
+        {
+          "start_s": -1.5,
+          "stop_s": 0.0,
+          "state": 2
+        },
+        {
+          "start_s": 0.0,
+          "stop_s": 0.047000000000025466,
+          "state": 0
+        },
+        {
+          "start_s": 0.047000000000025466,
+          "stop_s": 1.0470000000000255,
+          "state": 1
+        },
+        {
+          "start_s": 1.0470000000000255,
+          "stop_s": 1.5,
+          "state": 2
+        }
+      ]
+    },
+    {
+      "run": "S10R01",
+      "center_s": 2520.343,
+      "channel_column": 8,
+      "visible_samples": 192,
+      "rejected_samples": 96,
+      "settling_samples": 0,
+      "usable_samples": 96,
+      "max_absolute_raw_g": 0.619,
+      "state_intervals": [
+        {
+          "start_s": -1.5,
+          "stop_s": 0.0,
+          "state": 2
+        },
+        {
+          "start_s": 0.0,
+          "stop_s": 1.5,
+          "state": 0
+        }
+      ]
+    }
+  ]
+}

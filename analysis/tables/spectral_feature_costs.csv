@@ -1,0 +1,3 @@
+estimator,pure_feature_ms_per_window,windows_per_repeat,repeats,features
+rectangular,0.028577916033100337,500,3,27
+welch,0.12400799995521083,500,3,27

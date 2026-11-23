@@ -1,0 +1,13 @@
+Across 17 recordings from 10 participants, the local files contain 1,917,887 samples, 297.09 annotated minutes and 237 contiguous freeze episodes. Freeze exposure is 28.85 minutes (9.7% of annotated time).
+
+For the primary 4-second, three-sensor LDA model, participant-macro balanced accuracy was 0.831 (95% participant bootstrap interval 0.786–0.880), sensitivity 0.778, and precision 0.414. Macro cue-event sensitivity was 0.784; pooled event sensitivity was 0.793. The controller produced 3.797 false cues per decision-available minute (pooled). The mean of participant median latencies among detected events was 1.40 seconds.
+
+For the primary 4-second, three-sensor LR model, participant-macro balanced accuracy was 0.820 (95% participant bootstrap interval 0.776–0.867), sensitivity 0.785, and precision 0.389. Macro cue-event sensitivity was 0.782; pooled event sensitivity was 0.823. The controller produced 4.511 false cues per decision-available minute (pooled). The mean of participant median latencies among detected events was 1.56 seconds.
+
+The paired participant-macro balanced-accuracy difference (LR minus LDA) was -0.011, with a 95% bootstrap interval of -0.045–0.017. This exploratory interval is conditional on the fitted folds; no multiplicity-adjusted superiority claim is made.
+
+A cue here means a simulated timestamp, not measured therapeutic benefit. All latency summaries condition on detection and should be interpreted alongside missed events. The exploratory ablations do not provide an unbiased performance estimate for a configuration chosen after inspecting the results.
+
+The audit identified an entirely zero-valued thigh sensor throughout S03R03’s annotated portion. S10R01 also contains partial thigh/trunk dropouts. The corrected primary analysis rejects all-zero sensor vectors and values exceeding 8 g before filtering, splits at every rejected interval, and refits all models. A threshold-sensitivity analysis repeats the primary models at 16 g. LDA then had macro balanced accuracy 0.833 and macro cue-event sensitivity 0.777 at 16 g. LR then had macro balanced accuracy 0.831 and macro cue-event sensitivity 0.786 at 16 g. This is a quality-control sensitivity analysis, not external validation or a rule for repairing sensor dropout.
+
+The common sample quality gate retains 285.21 of 297.09 annotated minutes; settling and full-window requirements reduce decision coverage further. All 237 original events remain in the scoring denominator. See DATA_QUALITY.md for interval-level exclusions and coverage.

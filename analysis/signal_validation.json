@@ -1,0 +1,14 @@
+{
+  "stream_chunk_max_absolute_errors": {
+    "1": 0.0,
+    "17": 0.0,
+    "64": 0.0,
+    "127": 0.0
+  },
+  "future_change_cut_sample": 1200,
+  "verified_unchanged_before_sample": 1000,
+  "prefix_rows_verified": 12,
+  "sampling_clock_max_error_ms": 0.625,
+  "group_delay_note": "Frequency-specific linear-filter delay; not total event-detection latency.",
+  "first_4s_decision_after_segment_start_s": 4.984375
+}

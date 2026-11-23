@@ -1,0 +1,20 @@
+{
+  "tested_at": "2026-11-22",
+  "python": "3.14.2",
+  "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+  "archive_files_verified": 176,
+  "original_notebook_code_cells_executed": 20,
+  "added_edit_test_cell_executed": true,
+  "source": "Fresh archive extraction; repository and environment folders are not copied into the test project.",
+  "environment": "Existing verified project Python environment; no fresh dependency installation performed.",
+  "notebook_execution_passed": true,
+  "saved_error_outputs": 0,
+  "widget_outputs": 0,
+  "setup_output_hidden": true,
+  "removed_report_files_recreated": false,
+  "saved_feature_prediction_hashes_unchanged": true,
+  "numerical_verification_groups_passed": 8,
+  "elapsed_seconds": 18.62,
+  "full_model_refit_performed": false,
+  "passed": true
+}

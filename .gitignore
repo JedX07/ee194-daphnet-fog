@@ -1,0 +1,46 @@
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build products and local packaging
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.zip
+*.tmp
+dist/
+build/
+analysis/PROJECT_REPORT.*
+analysis/cleanup_manifest.json
+analysis/figures/*.pdf
+
+# Historical document/widget builders; the notebook is the maintained source
+project_report.py
+latex_report.py
+project_notebook.py
+quality_notebook.py
+engineering_notebook.py
+signal_notebook.py
+fog_demo.py
+engineering_demo.py

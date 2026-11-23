@@ -1,0 +1,10 @@
+{
+  "amplitude_limit_mg": 8000,
+  "all_zero_vector": "reject if any sensor has all three axes zero",
+  "scope": "common all-three-sensor mask for every configuration",
+  "replacement": "none; split and reset at rejected samples",
+  "amplitude_rationale": "heuristic artifact gate; not a verified hardware limit",
+  "label_use": "quality decisions do not use annotations; annotations define evaluation exposure",
+  "event_policy": "all original annotated events remain in evaluation",
+  "sensitivity_limit_mg": 16000
+}

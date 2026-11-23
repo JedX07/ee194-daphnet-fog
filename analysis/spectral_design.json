@@ -1,0 +1,27 @@
+{
+  "original_features": 27,
+  "observed_training_rank": 18,
+  "nonredundant_features": 18,
+  "retained_per_axis": [
+    "log_loco",
+    "log_fi"
+  ],
+  "dropped_per_axis": [
+    "log_freeze"
+  ],
+  "identity": "log_fi = log_freeze - log_loco (same epsilon floors)",
+  "welch": {
+    "trailing_window_s": 4,
+    "subsegment_s": 2,
+    "window": "periodic Hann",
+    "overlap": 0.5,
+    "subsegments": 3,
+    "bin_spacing_hz": 0.5
+  },
+  "original": {
+    "trailing_window_s": 4,
+    "window": "rectangular",
+    "bin_spacing_hz": 0.25
+  },
+  "status": "Exploratory sensitivity only; original primary and cue-aware operating points remain unchanged."
+}

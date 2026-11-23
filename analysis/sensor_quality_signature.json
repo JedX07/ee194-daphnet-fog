@@ -1,0 +1,7 @@
+{
+  "features_4s.parquet": "6ccfc9b30ce55f32185d26c7bc504fb3075d4d47dd54d0b42be278f07fa8c531",
+  "recording_audit.csv": "f96cf5d48a61248bca9327ea11bd8148796239aead7b8c64677df23ceb661b82",
+  "fog_analysis.py": "85374502efad6308cf6ed5c9b649fe10e28c992a27d4bc26c1ec6fd7c7ca4e44",
+  "fog_robustness.py": "cb32127968234f3c869bdd643c8e38cf4a025a90f58164ca3c2dbd79de6ad842",
+  "fog_quality.py": "c75d53ae665558117594d409cb24c48c5de345c9ad144ea0187e96726a7aa9f4"
+}

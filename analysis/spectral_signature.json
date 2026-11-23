@@ -1,0 +1,7 @@
+{
+  "spectral_analysis.py": "2507b41a1b42ade341ee795ee8035498e356bca1aa978f3f2ab93a06c0c6bc16",
+  "fog_analysis.py": "85374502efad6308cf6ed5c9b649fe10e28c992a27d4bc26c1ec6fd7c7ca4e44",
+  "fog_quality.py": "c75d53ae665558117594d409cb24c48c5de345c9ad144ea0187e96726a7aa9f4",
+  "analysis/features_4s.parquet": "6ccfc9b30ce55f32185d26c7bc504fb3075d4d47dd54d0b42be278f07fa8c531",
+  "analysis/feature_approach_predictions.parquet": "5985b8c5e029c449b8bad0e03f6e1c511b57ecaccb7d749d6397f1e5cf6fb5b1"
+}
