@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "folds": 30,
+  "model_fold_comparisons": 90,
+  "timed_decisions": 5400,
+  "original_episodes": 237,
+  "checks": [
+    "Data and original code hashes unchanged",
+    "Saved windows/labels align with reconstructed metadata",
+    "Window confusion matrices unchanged",
+    "Independent streaming controller matches existing cue controller",
+    "Timed incremental pipelines reproduce saved scores and cue decisions",
+    "All original episodes retained",
+    "No-freezing participants kept in false-cue outcomes"
+  ],
+  "refits": 0,
+  "threshold_changes": 0,
+  "saved_evidence_verification": "passed",
+  "saved_evidence_checks": [
+    "Cue ledgers match subject counts and cooldown intervals",
+    "Event detection and first-cue delays recomputed from cue timestamps",
+    "All 237 events retained per seed/model",
+    "Participant-first means reproduce summary",
+    "Timing aggregates recomputed from 5400 measurements",
+    "No-freezing handling verified"
+  ]
+}

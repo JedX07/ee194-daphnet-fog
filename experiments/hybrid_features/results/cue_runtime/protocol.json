@@ -1,0 +1,29 @@
+{
+  "status": "Frozen exploratory replay and warm CPU benchmark",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "persistence": 2,
+  "cooldown_s": 2.0,
+  "reset": "Every quality/annotation segment and recording boundary",
+  "thresholds": "Unchanged validation-selected thresholds from original LR fits",
+  "primary_false_cue_denominator": "Decision-available minutes; also report all annotated minutes",
+  "event_denominator": "All original episodes, including unobservable/missed episodes",
+  "latency": "First cue during annotation minus onset; missed episodes have no latency",
+  "benchmark": {
+    "samples_per_participant": 12,
+    "repeats": 5,
+    "warmup_passes": 2,
+    "hardware": "arm64",
+    "platform": "macOS-15.7.4-arm64-arm-64bit",
+    "threads": 2,
+    "device": "cpu",
+    "measured": "Quality/gap checks, unit conversion, 32-sample causal filtering, window update, features, normalization, LR, cue step",
+    "excluded": "Sensor acquisition, disk I/O, model loading, startup, physical actuator latency",
+    "model_size": "Uncompressed serialized LR choice/scaler plus encoder weights and normalization if needed; no temporary CNN head or framework dependencies"
+  },
+  "elapsed_seconds": 15.798224208,
+  "script_sha256": "c1b3d33ce66884d28905f6fb640a8f8309d2a7447d3f03ad41acb48661609fa9"
+}

@@ -2,6 +2,8 @@
 
 [Follow-up: why hybrid LR helped S09 but hurt S05](DIAGNOSTICS.md).
 
+[Follow-up: simulated cue comparison and runtime measurements](CUE_RUNTIME.md).
+
 The hybrid LR model's participant-mean balanced accuracy was **3.12 percentage points higher** than handcrafted LR, after averaging each participant across seeds 2026, 2027 and 2028. It improved 4/8 participants with both classes. This is an exploratory comparison, not evidence of clinical benefit or a population-level superiority claim.
 
 ## Question and design

@@ -4,3 +4,4 @@ results/**/*.pt
 results/**/*.npz
 results/**/predictions.csv.gz
 results/diagnostics/local/
+results/cue_runtime/local/
