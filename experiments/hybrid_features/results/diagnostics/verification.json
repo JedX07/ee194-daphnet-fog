@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "cases": 6,
+  "refitted_models": 0,
+  "changed_thresholds": 0,
+  "input_hashes_checked": true,
+  "checks": [
+    "Reconstructed predictions match all saved scores and decisions",
+    "Prediction window IDs and labels match reconstructed inputs",
+    "Episode windows lie within original annotated freezing intervals",
+    "Saved event annotations match events regenerated from raw data",
+    "Paired episode counts reconcile with totals",
+    "Near and far false positives reconcile with confusion matrices"
+  ],
+  "interpretation": "Post-hoc diagnostics on two selected test participants, not independent validation",
+  "script_sha256": "08f1e51a683ee196a5bb1a86b367eecf6605918715f7d1ba33002ed8d311e38c"
+}

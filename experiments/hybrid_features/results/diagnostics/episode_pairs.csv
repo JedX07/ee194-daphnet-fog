@@ -1,0 +1,7 @@
+subject,seed,both_detect,hybrid_only,handcrafted_only,neither
+S05,2026,50,1,11,4
+S05,2027,48,1,13,4
+S05,2028,46,0,15,5
+S09,2026,15,8,0,4
+S09,2027,15,8,0,4
+S09,2028,15,6,0,6

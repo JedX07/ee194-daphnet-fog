@@ -3,3 +3,4 @@ results/**/*.joblib
 results/**/*.pt
 results/**/*.npz
 results/**/predictions.csv.gz
+results/diagnostics/local/

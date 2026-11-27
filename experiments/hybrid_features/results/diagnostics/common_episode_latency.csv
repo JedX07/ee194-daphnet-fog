@@ -1,0 +1,7 @@
+subject,seed,common_detected_episodes,median_hybrid_minus_handcrafted_latency_s
+S05,2026,50,0.0
+S05,2027,48,0.0
+S05,2028,46,0.0
+S09,2026,15,-1.5
+S09,2027,15,-1.5
+S09,2028,15,-0.5
