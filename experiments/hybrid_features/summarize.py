@@ -182,7 +182,6 @@ The runner refuses to overwrite an existing output directory. Default seeds are 
 
 On the original complete local run, `python experiments/hybrid_features/summarize.py` recomputes metrics from saved predictions, checks validation selections and regenerates this report and plot. A fresh Git clone lacks the individual prediction files: to repeat that verification, move the bundled `results/` folder aside, run `python experiments/hybrid_features/run.py` with the default output, then run `summarize.py`. See `results/verification.json` for the checks performed before publication.
 
-The original notebook is unchanged. OpenAI Codex assisted with implementation, execution and reporting.
 """
     (HERE / "README.md").write_text(report)
     print(table(display))
