@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "rows": 180,
+  "prediction_windows": 100458,
+  "checks": [
+    "Code and dataset hashes match the executed protocol",
+    "Reference functions match original notebook",
+    "All requested folds and seeds complete",
+    "Metrics independently recomputed from saved predictions",
+    "Thresholded predictions match scores",
+    "Selected settings maximize saved validation grids with original tie breaking",
+    "No-freezing participants excluded from BA",
+    "Handcrafted baseline identical across seeds"
+  ],
+  "training_time_assertions": [
+    "Disjoint participant splits",
+    "Training-only scaler means and counts",
+    "Frozen encoder",
+    "Matched window counts and feature shapes"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.9.6",
+  "platform": "macOS-15.7.4-arm64-arm-64bit",
+  "device": "cpu",
+  "threads": 2,
+  "packages": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "torch": "2.8.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.9.4"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "seed": 2026,
+  "best_epoch": 3,
+  "best_val_loss": 1.023176656066533,
+  "training_seconds": 17.705782,
+  "device": "cpu",
+  "config": {
+    "regularized": false,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  }
+}

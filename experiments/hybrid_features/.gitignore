@@ -1,0 +1,5 @@
+# Keep fitted artifacts and individual window predictions local.
+results/**/*.joblib
+results/**/*.pt
+results/**/*.npz
+results/**/predictions.csv.gz

@@ -12,6 +12,7 @@ Open [Daphnet_FoG_Research.ipynb](Daphnet_FoG_Research.ipynb) on GitHub to read 
 - [Presentation slides](analysis/presentation/Project_Presentation.pptx) and [PDF](analysis/presentation/Project_Presentation.pdf)
 - [Detailed methods and evidence map](RESEARCH_README.md)
 - [Runtime verification](analysis/runtime_verification.json)
+- [Hybrid handcrafted + CNN experiment](experiments/hybrid_features/README.md): matched 45-, 32-, and 77-feature comparisons across ten participant folds and three training seeds, using the companion CNN notebook's protocol. This is separate from the nested evaluation below.
 
 ## What this project evaluates
 
