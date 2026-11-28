@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "negative preserves cooldown",
+    "labels do not affect cues",
+    "future decisions do not change earlier cues",
+    "quality block resets both states",
+    "half-open event boundaries",
+    "unobservable original episode retained in denominator"
+  ],
+  "code_sha256": "337d930c3850074f7ad20a8ee9e0b2de082154e98be71d351a062f9f072e9390"
+}

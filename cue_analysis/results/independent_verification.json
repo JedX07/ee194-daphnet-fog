@@ -1,0 +1,630 @@
+{
+  "complete": true,
+  "folds_checked": 30,
+  "fixtures_passed": [
+    "Negative resets persistence but not cooldown",
+    "Sustained positives repeat without clearing persistence",
+    "Quality-block boundaries reset persistence and cooldown",
+    "Labels do not change trigger timestamps",
+    "Event onset inclusive, offset exclusive; unavailable episode retained"
+  ],
+  "original_function_source_sha256": "85374502efad6308cf6ed5c9b649fe10e28c992a27d4bc26c1ec6fd7c7ca4e44",
+  "exact_metadata_alignment": true,
+  "thresholded_decisions_verified": true,
+  "independent_loop_matches_original_cues_for": true,
+  "episodes_original_denominator_preserved": true,
+  "checked_folds": [
+    {
+      "seed": 2026,
+      "subject": "S01",
+      "decisions": 3773,
+      "prediction_sha256": "223d9da27f9afd102b554e7a691f3825cc1a173211ff9642e4a770d2b1ea67fe"
+    },
+    {
+      "seed": 2026,
+      "subject": "S02",
+      "decisions": 2812,
+      "prediction_sha256": "88dc334f783f202a9defc1f4fce31b7a4f1a906a927f40bcff75e9b584051b10"
+    },
+    {
+      "seed": 2026,
+      "subject": "S03",
+      "decisions": 3310,
+      "prediction_sha256": "3984387450ec6a7ce681046b9c870eade43ff4eeeb5a8fea5a45409f909ecf5d"
+    },
+    {
+      "seed": 2026,
+      "subject": "S04",
+      "decisions": 4112,
+      "prediction_sha256": "230bea3114a902d72da9433367658e84c3d05474fd0f192d7275312e4d3d0990"
+    },
+    {
+      "seed": 2026,
+      "subject": "S05",
+      "decisions": 4110,
+      "prediction_sha256": "a47500a8af92710b4b7b0c0e209bd8b06d76ad5c804afc168a1ced41255e117d"
+    },
+    {
+      "seed": 2026,
+      "subject": "S06",
+      "decisions": 3710,
+      "prediction_sha256": "805f6a72870749ff4971d838b8aa6f9151c47b03db9904fc95d71cca320f3139"
+    },
+    {
+      "seed": 2026,
+      "subject": "S07",
+      "decisions": 3117,
+      "prediction_sha256": "0fb2dfa83b414464b35a291ca804ef17fb0b5a25cc39b7ce3816e4926350ae23"
+    },
+    {
+      "seed": 2026,
+      "subject": "S08",
+      "decisions": 1504,
+      "prediction_sha256": "93d5df561a89c7c6dc758e78a0b0f1d8f0bb67fea129b104cc1f8f97e4526560"
+    },
+    {
+      "seed": 2026,
+      "subject": "S09",
+      "decisions": 3401,
+      "prediction_sha256": "28fb2bc1601793494ffa3b97b3e1b137a7c0f66d61d6cceb2785b35f3a18c2a3"
+    },
+    {
+      "seed": 2026,
+      "subject": "S10",
+      "decisions": 3637,
+      "prediction_sha256": "b8be9a4ab158b574db00c4343293ab1957fbb22d99ed1d855e9de3f2e5b78bdc"
+    },
+    {
+      "seed": 2027,
+      "subject": "S01",
+      "decisions": 3773,
+      "prediction_sha256": "c1aedf6988d5a8dad9ef9ec1611ca5277fbb5f8f4e6477da9c8eb6f3ea0035db"
+    },
+    {
+      "seed": 2027,
+      "subject": "S02",
+      "decisions": 2812,
+      "prediction_sha256": "495cfbb27a03bd75ba354312cf65ec3a153c920ae9626926765a95fe69955da9"
+    },
+    {
+      "seed": 2027,
+      "subject": "S03",
+      "decisions": 3310,
+      "prediction_sha256": "c74ee1208d0deaddc2b7462f0998e5909bd50b9f194b452535b0c4d9852fbba7"
+    },
+    {
+      "seed": 2027,
+      "subject": "S04",
+      "decisions": 4112,
+      "prediction_sha256": "bad14208352124bfc3a74b38d6f27a83bb16f4f49dadb62ac8c6135af1cc0a7a"
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "decisions": 4110,
+      "prediction_sha256": "5a433f821821e323abfff19d1c81d9aa58079f4287ed18e03260efaba29cb510"
+    },
+    {
+      "seed": 2027,
+      "subject": "S06",
+      "decisions": 3710,
+      "prediction_sha256": "d6f0ec2798381934662fa3c259497c5a6088cac9d6160602d8431a589195df70"
+    },
+    {
+      "seed": 2027,
+      "subject": "S07",
+      "decisions": 3117,
+      "prediction_sha256": "2036c24387803e0be32facbbfa96d18671b43e5d312670e7786f6965d214c67d"
+    },
+    {
+      "seed": 2027,
+      "subject": "S08",
+      "decisions": 1504,
+      "prediction_sha256": "acac77f5985cac0253e9b8d159d521a21c6fa4a6dbf3a5efab37c0cc8a5ad1eb"
+    },
+    {
+      "seed": 2027,
+      "subject": "S09",
+      "decisions": 3401,
+      "prediction_sha256": "640dcfae9399b8f487ebecb20a187538643bb7460d72a9615ec2c9bbd6482db9"
+    },
+    {
+      "seed": 2027,
+      "subject": "S10",
+      "decisions": 3637,
+      "prediction_sha256": "3cc5cfd7809117eadc34a41848f5d47bca883209e2f31e008329f6de0e98e4a2"
+    },
+    {
+      "seed": 2028,
+      "subject": "S01",
+      "decisions": 3773,
+      "prediction_sha256": "23b65ddc60c9e49f7395f77f2e7f17f6f0312746f5abd02e20edaea8ebff4980"
+    },
+    {
+      "seed": 2028,
+      "subject": "S02",
+      "decisions": 2812,
+      "prediction_sha256": "741aad46965b1982abf44e17b7f25ecd1b09e98b342720b1934b4f06fdf56cb8"
+    },
+    {
+      "seed": 2028,
+      "subject": "S03",
+      "decisions": 3310,
+      "prediction_sha256": "ee77e02512ea245dd34d5537d8c3673429e9022861bba48e7e306c7bc5f5b27d"
+    },
+    {
+      "seed": 2028,
+      "subject": "S04",
+      "decisions": 4112,
+      "prediction_sha256": "260fcd0f7abf661af65123532f76fb9716d0fc95cd9c44697f741d679e0516b1"
+    },
+    {
+      "seed": 2028,
+      "subject": "S05",
+      "decisions": 4110,
+      "prediction_sha256": "a0b1c0db47c719975da3c7a2a03fd49d38e2010a7828e2994538b81fcabda663"
+    },
+    {
+      "seed": 2028,
+      "subject": "S06",
+      "decisions": 3710,
+      "prediction_sha256": "b2ba53ae02bcae45cd230709a380b09aa84814efaca0a1905e3e2925888ee64e"
+    },
+    {
+      "seed": 2028,
+      "subject": "S07",
+      "decisions": 3117,
+      "prediction_sha256": "57a84cbd4198903854b0cd5ebc596af538a53abd6c2a9de02201831b9886c11f"
+    },
+    {
+      "seed": 2028,
+      "subject": "S08",
+      "decisions": 1504,
+      "prediction_sha256": "c2fc062c0191b14ef1cf46e446b581e16e83b80a3194a918ae91f8d43a4e52ad"
+    },
+    {
+      "seed": 2028,
+      "subject": "S09",
+      "decisions": 3401,
+      "prediction_sha256": "e291d15f122afa1e8659fe943c693021e7c69682d247f8083c2fd566c1f0350d"
+    },
+    {
+      "seed": 2028,
+      "subject": "S10",
+      "decisions": 3637,
+      "prediction_sha256": "a9d1064f04199fa3b019c5b80d84d40bf03e04744164d032d88d84f8ebd85719"
+    }
+  ],
+  "published_P2C2_discrepancies": [
+    {
+      "seed": 2026,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 583.0,
+      "published": 584.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "events_detected",
+      "regenerated": 16.0,
+      "published": 18.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "event_sensitivity",
+      "regenerated": 0.6956521739130435,
+      "published": 0.782608695652174
+    },
+    {
+      "seed": 2026,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "median_latency_s",
+      "regenerated": 1.2894999999998618,
+      "published": 1.335999999999899
+    },
+    {
+      "seed": 2026,
+      "subject": "S02",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 52.0,
+      "published": 51.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S02",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 133.0,
+      "published": 132.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S02",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 2.220541790845603,
+      "published": 2.1778390640985723
+    },
+    {
+      "seed": 2026,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 71.0,
+      "published": 72.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 193.0,
+      "published": 195.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "median_latency_s",
+      "regenerated": 1.030999999999949,
+      "published": 1.1090000000000373
+    },
+    {
+      "seed": 2026,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 2.075754691842095,
+      "published": 2.104990673417336
+    },
+    {
+      "seed": 2026,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 97.0,
+      "published": 98.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 156.0,
+      "published": 157.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 3.1497501205002663,
+      "published": 3.182221771227073
+    },
+    {
+      "seed": 2026,
+      "subject": "S07",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 81.0,
+      "published": 82.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S07",
+      "features": "Hybrid",
+      "metric": "median_latency_s",
+      "regenerated": 0.9140000000000157,
+      "published": 0.9215000000000373
+    },
+    {
+      "seed": 2026,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 53.0,
+      "published": 54.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 116.0,
+      "published": 117.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 4.239293451091485,
+      "published": 4.319280119980004
+    },
+    {
+      "seed": 2026,
+      "subject": "S09",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 28.0,
+      "published": 36.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S09",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 144.0,
+      "published": 155.0
+    },
+    {
+      "seed": 2026,
+      "subject": "S09",
+      "features": "Hybrid",
+      "metric": "median_latency_s",
+      "regenerated": 1.6720000000000255,
+      "published": 1.656000000000006
+    },
+    {
+      "seed": 2026,
+      "subject": "S09",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 0.989472134285504,
+      "published": 1.2721784583670765
+    },
+    {
+      "seed": 2027,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 271.0,
+      "published": 272.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 321.0,
+      "published": 322.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S01",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 8.625565704623444,
+      "published": 8.657394360360062
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 85.0,
+      "published": 68.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 226.0,
+      "published": 191.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "events_detected",
+      "regenerated": 47.0,
+      "published": 41.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "event_sensitivity",
+      "regenerated": 0.7121212121212122,
+      "published": 0.6212121212121212
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "median_latency_s",
+      "regenerated": 1.2189999999998236,
+      "published": 1.532000000000039
+    },
+    {
+      "seed": 2027,
+      "subject": "S05",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 2.4850584338954658,
+      "published": 1.9880467471163727
+    },
+    {
+      "seed": 2027,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 105.0,
+      "published": 103.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 164.0,
+      "published": 162.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 3.409523326314721,
+      "published": 3.3445800248611075
+    },
+    {
+      "seed": 2027,
+      "subject": "S07",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 102.0,
+      "published": 101.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S07",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 137.0,
+      "published": 136.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S07",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 3.9313854399823343,
+      "published": 3.8928424454727035
+    },
+    {
+      "seed": 2027,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 58.0,
+      "published": 57.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 108.0,
+      "published": 107.0
+    },
+    {
+      "seed": 2027,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 4.639226795534078,
+      "published": 4.559240126645559
+    },
+    {
+      "seed": 2028,
+      "subject": "S04",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 69.0,
+      "published": 73.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S04",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 69.0,
+      "published": 73.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S04",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 2.0145372707642712,
+      "published": 2.131322040083939
+    },
+    {
+      "seed": 2028,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 48.0,
+      "published": 49.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 95.0,
+      "published": 96.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S06",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 1.5586392348867297,
+      "published": 1.5911108856135365
+    },
+    {
+      "seed": 2028,
+      "subject": "S07",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 102.0,
+      "published": 103.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "false_cues",
+      "regenerated": 89.0,
+      "published": 87.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "cues",
+      "regenerated": 155.0,
+      "published": 153.0
+    },
+    {
+      "seed": 2028,
+      "subject": "S08",
+      "features": "Hybrid",
+      "metric": "false_cues_per_available_minute",
+      "regenerated": 7.118813531078153,
+      "published": 6.958840193301117
+    }
+  ],
+  "main_comparison": {
+    "passed": true,
+    "participant_rows": 120,
+    "event_rows": 2844,
+    "cue_rows": 17531,
+    "participant_seed_mean_rows": 40,
+    "seed_summary_rows": 12,
+    "metrics": [
+      "false_cues",
+      "cues",
+      "events",
+      "events_detected",
+      "events_observable",
+      "event_sensitivity",
+      "median_latency_s",
+      "available_minutes",
+      "decision_coverage",
+      "false_cues_per_available_minute",
+      "cue_precision"
+    ],
+    "summary_aggregation": "Seeds averaged within participants before macro means"
+  }
+}

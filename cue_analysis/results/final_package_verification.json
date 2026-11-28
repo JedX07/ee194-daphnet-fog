@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "notebook_code_cells_executed": 8,
+  "notebook_errors": 0,
+  "checks": [
+    "Notebook JSON and execution",
+    "Text and table consistency",
+    "Frozen prediction snapshot hashes",
+    "Replay code unchanged",
+    "Eight result tables equal verified prior analysis",
+    "First-person wording, no named people or source citations",
+    "Denominator review",
+    "ZIP integrity"
+  ],
+  "main_conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "prediction_files": 30,
+  "new_model_training": false,
+  "online_uploads": false,
+  "notebook_sha256": "49c2c6746188e51591a4f35c1266f50852af8a1db5e76daf765ff6d9d17775d8",
+  "team_summary_sha256": "cf7486e5dfc3cc255b480be1a7e53151f1d524767a6d9245449578f9336257e9"
+}
