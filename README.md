@@ -65,6 +65,16 @@ The notebook defaults to `RUN_EXPERIMENT = False` and includes its saved outputs
 
 ## Verify or reproduce
 
+### CNN companion notebooks
+
+The root requirements include PyTorch for the CNN notebooks (CPU supported; GPU optional). PyTorch is resolved for your platform rather than pinned to the historical core-analysis environment. If a pinned dependency is unavailable, use `python -m pip install -r requirements.txt`.
+
+Open `CNN+LDA:LR_Analysis/CNN_Regularized_and_Results.ipynb` locally from the repository root or its analysis folder. In Google Colab, run the setup cells and upload either a GitHub repository ZIP or `colab_inputs.zip` when prompted. The notebook finds nested ZIP folders automatically and does not require Google Drive. It checks dependencies and the presence of all 17 recordings before training.
+
+Run cells in order to reproduce the analysis. Full execution retrains the CNNs across ten held-out participants and can take substantially longer than setup. New models and results go to `cnn_runs/<UTC timestamp>/`; download this folder before ending a Colab session. The notebook retains historical outputs for reading; they are not results from the setup-only verification.
+
+### Main pipeline
+
 ```sh
 python verify_all.py
 python run_project.py

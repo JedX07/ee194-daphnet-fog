@@ -44,3 +44,6 @@ engineering_notebook.py
 signal_notebook.py
 fog_demo.py
 engineering_demo.py
+
+# Local CNN notebook runs
+cnn_runs/

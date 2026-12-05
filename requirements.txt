@@ -20,3 +20,7 @@ pillow
 threadpoolctl
 traitlets
 ipython
+
+# CNN companion notebooks: resolve a PyTorch wheel for the current platform.
+# PyTorch is not part of the historical core-analysis version lock.
+torch>=2.2
