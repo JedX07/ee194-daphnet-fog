@@ -1,0 +1,7 @@
+approach,balanced_accuracy_%,sd_across_seeds_pts,auc,sensitivity_%,specificity_S04_S10_%,participants_better_than_handcrafted_LR
+Handcrafted + LDA,80.021,0.0,0.893,80.077,90.117,3/8
+Handcrafted + LR,80.602,0.0,0.882,79.159,86.109,0/8
+CNN decoder (end-to-end),73.695,1.173,0.89,65.416,77.34,2/8
+CNN features + LR,74.776,3.257,0.891,66.441,82.446,2/8
+Untrained CNN features + LR,66.872,2.863,0.766,71.827,55.952,1/8
+Hybrid (handcrafted + CNN) + LR,76.591,2.912,0.904,70.17,75.452,2/8

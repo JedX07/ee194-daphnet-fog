@@ -1,0 +1,4 @@
+approach,parameters,multiply_adds,feature_ms,decoder_ms,model_bytes,total_ms_per_decision
+Handcrafted + LDA,46,FFT of 9 channels + 45,0.07577571000031942,0.2093593000002632,19504,0.2851350100005826
+Handcrafted + LR,46,FFT of 9 channels + 45,0.07462081333339181,0.19734946000047177,2557,0.2719702733338636
+CNN decoder (end-to-end),3649,"585,760",0.0,0.12301303333363953,17429,0.12301303333363953

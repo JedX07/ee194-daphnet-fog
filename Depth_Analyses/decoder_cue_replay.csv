@@ -1,0 +1,7 @@
+approach,episodes_cued_of_237,event_coverage_%,false_cues_per_min,median_latency_s
+Handcrafted + LDA,193.0,79.46,4.63,1.25
+Handcrafted + LR,193.0,78.13,4.53,1.34
+CNN decoder (end-to-end),146.33,66.28,5.29,1.99
+CNN features + LR,146.0,67.9,4.73,1.79
+Untrained CNN features + LR,156.67,74.94,10.61,1.28
+Hybrid (handcrafted + CNN) + LR,155.67,69.82,5.05,2.4
