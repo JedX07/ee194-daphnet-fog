@@ -15,7 +15,7 @@ Open [Daphnet_FoG_Research.ipynb](Daphnet_FoG_Research.ipynb) on GitHub to read 
 - [Sensor tilt test](Rotation_Robustness_Analysis/)
 - [CNN decoder, standing-still and cost tests](Depth_Analyses/)
 - [Misk: hybrid handcrafted + CNN features](https://github.com/JedX07/ee194-daphnet-fog/tree/experiment/hybrid-cnn-handcrafted/experiments/hybrid_features) — methods, saved results, and reproduction instructions on the `experiment/hybrid-cnn-handcrafted` branch.
-- [Misk: matched cue-rule analysis](https://github.com/JedX07/ee194-daphnet-fog/tree/cue-rule-analysis/cue_analysis) — [executed notebook](https://github.com/JedX07/ee194-daphnet-fog/blob/cue-rule-analysis/cue_analysis/Cue_Rule_Analysis.ipynb), frozen input predictions, and results comparing handcrafted and hybrid LR under the original and transferred cue rules.
+- [Jeddy Xu: matched cue-rule analysis](https://github.com/JedX07/ee194-daphnet-fog/tree/cue-rule-analysis/cue_analysis) — [executed notebook](https://github.com/JedX07/ee194-daphnet-fog/blob/cue-rule-analysis/cue_analysis/Cue_Rule_Analysis.ipynb), frozen input predictions, and results comparing handcrafted and hybrid LR under the original and transferred cue rules.
 
 These two contributions are on separate branches and are not included in a download of `main`. Follow the links above to inspect them, or select the corresponding branch before downloading its code and results.
 
