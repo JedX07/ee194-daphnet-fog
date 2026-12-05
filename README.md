@@ -12,6 +12,8 @@ Open [Daphnet_FoG_Research.ipynb](Daphnet_FoG_Research.ipynb) on GitHub to read 
 - [Presentation slides](analysis/presentation/Project_Presentation.pptx) and [PDF](analysis/presentation/Project_Presentation.pdf)
 - [Detailed methods and evidence map](RESEARCH_README.md)
 - [Runtime verification](analysis/runtime_verification.json)
+- [Sensor tilt test](Rotation_Robustness_Analysis/)
+- [CNN decoder, standing-still and cost tests](Depth_Analyses/)
 
 ## What this project evaluates
 
@@ -29,6 +31,17 @@ The notebook also reports an available-class average across all ten participants
 The exploratory cue-aware spectral LDA controller reduces participant-macro false cues from **4.14 to 1.69 per decision-available minute**, while event sensitivity falls from **79.2% to 65.1%**. These describe the frequency-feature controller comparison, not the primary combined-feature models.
 
 This is a retrospective laboratory proof of concept. Cues are simulated; assistance benefit, independent daily-living generalization, and physical sensor reattachment were not established. Bootstrap intervals condition on saved fitted models.
+
+## Follow-up analyses
+
+Two folders build on the main notebook, using the same windows and held-out participants.
+
+**[Rotation_Robustness_Analysis/](Rotation_Robustness_Analysis/):** tilts each held-out person's sensors in software (0-90 degrees) to mimic putting a sensor back on at a different angle. At 90 degrees, logistic regression drops from 79.7% to 53.3% balanced accuracy without any extra false alarms to warn the user. Training on tilted copies of the data recovers most of it (74.5%).
+
+**[Depth_Analyses/](Depth_Analyses/):**
+- Tests the CNN as the decoder: it ranks windows well (AUC 0.89), but reaches only 73.7% balanced accuracy, against 80.6% for handcrafted logistic regression.
+- Checks whether standing still is mistaken for freezing: only 13.8% of standing windows were flagged, but freezes with almost no movement were often missed (51.4% detected).
+- Measures the cost of one decision (time, arithmetic and memory).
 
 ## Install and open
 
@@ -77,6 +90,8 @@ analysis/tables/            Numerical evidence and fold audits
 analysis/*.parquet         Features and held-out predictions
 analysis/figures/           Static PNG figures
 analysis/presentation/      Slide deck and speaker notes
+Rotation_Robustness_Analysis/  Sensor tilt test
+Depth_Analyses/             CNN decoder, standing-still and cost tests
 dataset/                    Original Daphnet recordings
 doc/ and scripts/           Original dataset documentation and MATLAB code
 ```
@@ -89,4 +104,4 @@ Original dataset: Daphnet Freezing of Gait, DOI **10.24432/C56K78**. The supplie
 
 Bächlin M, Plotnik M, Roggen D, et al. *Wearable Assistant for Parkinson’s Disease Patients With the Freezing of Gait Symptom.* IEEE Transactions on Information Technology in Biomedicine. 2010;14(2):436–446.
 
-Original dataset files, supplied documentation and third-party material retain their original terms. No new repository-wide license is assigned by this packaging step. OpenAI Codex assisted with code, analysis review, figures, documentation and packaging.
+Original dataset files, supplied documentation and third-party material retain their original terms. No new repository-wide license is assigned by this packaging step. OpenAI Codex and Anthropic's Claude assisted with code, analysis review, figures, documentation, and packaging.
